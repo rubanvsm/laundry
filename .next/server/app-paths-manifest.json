@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/superadmin/page": "app/superadmin/page.js",
+  "/superadmin/reports/page": "app/superadmin/reports/page.js",
+  "/superadmin/settings/page": "app/superadmin/settings/page.js",
+  "/superadmin/users/page": "app/superadmin/users/page.js",
+  "/superadmin/companies/page": "app/superadmin/companies/page.js"
+}
